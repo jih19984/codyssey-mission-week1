@@ -174,8 +174,8 @@ $ rm /Users/jih199840248/hungry2/test1.py
 
 ✅ cat  
 
--> 리눅스/유닉스 운영체제에서 파일의 내용을 터미널에 출력하기 위한 명령어
--> python의 print와 비슷하다고 생각하자.
+-> 리눅스/유닉스 운영체제에서 파일의 내용을 터미널에 출력하기 위한 명령어  
+-> python의 print와 비슷하다고 생각하자.  
 -> cat 파일명  
 ```
 $ cat test2.py
@@ -396,7 +396,7 @@ CONTAINER ID   NAME      CPU %     MEM USAGE / LIMIT   MEM %     NET I/O   BLOCK
 ```
 
 2.3. `hello-world` 컨테이너 실행 검증  
-✅ hello-world 컨테이너 실행
+✅ hello-world 컨테이너 실행  
 🙀 도커파일로 빌드한 뒤 이미지를 Run해야되지 않나요?
 -> hello-world는 도커 중앙저장소(hub)에 기본적으로 존재하는 테스트 이미지입니다.
 
@@ -442,7 +442,7 @@ root@0d8ff874e7c4:/#
 ✅ exit vs detach 차이
 | 구분 | exit | Detach |
 | --- | --- | --- |
-| 컨테이너 상태 | 종료됨 | 백그라운데서 계속 실행 |
+| 컨테이너 상태 | 종료됨 | 백그라운에서 계속 실행 |
 | 작동 원리 | 컨테이너를 지탱하던 메인 프로세스(bash)를 완전히 종료시킴 | 메인 프로세스를 살려둔 채, 터미널 입출력 연결만 끊음 |
 | 비유 | 컴퓨터 강제종료 | 프로그램을 켜둔채 창최소화 |
 | 조회 방법 | docker ps -a | docker ps |
@@ -474,7 +474,7 @@ $ touch Dockerfile
 🍎 프록시란?
 클라이언트와 서버 사이에서 주고받는 모든 네트워크 요청을 대신 받아 전달
 
-🙀 그러면 리버스 프록시는 뭔가요?
+🙀 그러면 리버스 프록시는 뭔가요?  
 일반적인 프록시는 클라이언트 바로 앞에 위치해 있다면, 리버스 프록시는 서버를 위한 프록시로 서버 바로 앞에 붙어 있습니다.  
 
 🍎 Alphine(알파인)
@@ -486,7 +486,7 @@ FROM nginx:alpine
 
 # 2. 컨테이너 내부로 복사할 텍스트 파일이나 설정 (선택사항)
 # 간단한 메인 페이지를 만들기 위해 index.html 생성
-RUN echo "<h1>Hello, Docker Wordl!</h1>" > /user/share/nginx/html/index.html
+RUN echo "<h1>Hello, Docker Wordl!</h1>" > /usr/share/nginx/html/index.html
 
 # 3. 컨테이너가 사용할 포트 명시 (문서화 용도)
 EXPOSE 80
@@ -692,11 +692,11 @@ git branch -M main
 git push -u origin main
 ```
 
-5.3. Git vs GitHub 역할 차이 정리
-✅ Git : 버전관리도구
+5.3. Git vs GitHub 역할 차이 정리  
+✅ Git : 버전관리도구  
 - 내 컴퓨터 내부 파일의 변경 이록을 기록/관리
 
-✅ GitHub : 원격 저장소
+✅ GitHub : 원격 저장소  
 - Git기반 프로젝트를 클라우드에 올리고 팀원들과 공유 협업
 
 ### 6. 문제 해결 및 보안
