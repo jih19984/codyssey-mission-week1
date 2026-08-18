@@ -1,0 +1,15 @@
+{
+  "id": "audit-20260818-043557-memory-proposal-status-changed-0c47eaf6",
+  "created_at": "2026-08-18T04:35:57+00:00",
+  "event_type": "MEMORY_PROPOSAL_STATUS_CHANGED",
+  "actor": "user",
+  "source_type": "memory_proposal",
+  "source_id": "proposal-20260818-043520-proposal-46eb1e40",
+  "target_type": "",
+  "target_id": "",
+  "message": "MATERIALIZED",
+  "data": {
+    "status": "MATERIALIZED",
+    "reason": ""
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "memory-20260818-043558-readme-6-25824c48",
+  "memory_type": "decisions",
+  "status": "ACTIVE",
+  "created_at": "2026-08-18T04:35:58+00:00",
+  "updated_at": "2026-08-18T04:35:58+00:00",
+  "title": "README를 미션 체크리스트 6개 섹션 기준 폴더로 분리하기로 결정",
+  "body": "Workflow Advisor가 제안한 안 중 '미션 체크리스트 기준 주제별 폴더 분리'를 채택했습니다. 현재 README.md가 터미널/권한, Docker 기본 운영, Dockerfile·네트워크, 데이터 영속성, Git·GitHub, 문제해결 6개 섹션을 하나의 긴 문서에 담고 있어 특정 항목(chmod 실습, 볼륨 영속성 검증 등)을 찾기 어렵다는 문제를 해결하기 위함입니다. 01-terminal-permissions/ ~ 06-troubleshooting/ 폴더를 만들고 각 폴더에 해당 섹션 설명과 관련 스크린샷(images/ 하위)을 배치하며, 루트 README.md는 개요와 각 폴더 링크만 남깁니다. 트레이드오프로 기존 README 라이팅, 이미지 경로(images/mkdir_prc.png 등) 전면 갱신이 필요하고, 폴더가 늘어나 단일 파일 탐색을 선호하는 협업자에게는 탐색 비용이 늘 수 있음을 감수했습니다. 이 변경은 Loom Job/Task나 Memory 계약(workflow-advisor, workflow-memory)에 영향을 주지 않는 순수 로컬 문서/자산 재배치입니다.",
+  "source_proposal_id": "proposal-20260818-043520-readme-6-063545e7",
+  "source_prompt": "현재 프로젝트의 폴더 구조를 정의해주세요.",
+  "source_type": "web_agent_suggestion",
+  "source_ref": "local-web",
+  "actor": "user",
+  "resolved_at": "",
+  "superseded_by": "",
+  "archived_at": "",
+  "metadata": {
+    "suggested_type": "decision",
+    "advisor_session_id": "advisor-9eb35c80c6e8",
+    "advisor_option_id": "topic-mapped",
+    "advisor_context_paths": [
+      "README.md",
+      ".loom/project.md",
+      "AGENTS.md"
+    ]
+  },
+  "category_key": "decision"
+}

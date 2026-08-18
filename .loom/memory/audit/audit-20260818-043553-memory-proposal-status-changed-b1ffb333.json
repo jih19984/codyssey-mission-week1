@@ -1,0 +1,15 @@
+{
+  "id": "audit-20260818-043553-memory-proposal-status-changed-b1ffb333",
+  "created_at": "2026-08-18T04:35:53+00:00",
+  "event_type": "MEMORY_PROPOSAL_STATUS_CHANGED",
+  "actor": "user",
+  "source_type": "memory_proposal",
+  "source_id": "proposal-20260818-043520-proposal-46eb1e40",
+  "target_type": "",
+  "target_id": "",
+  "message": "ACCEPTED",
+  "data": {
+    "status": "ACCEPTED",
+    "reason": "사용자가 보존 후보를 승인했습니다."
+  }
+}

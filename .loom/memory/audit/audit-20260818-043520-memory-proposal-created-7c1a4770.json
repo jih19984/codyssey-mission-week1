@@ -1,0 +1,14 @@
+{
+  "id": "audit-20260818-043520-memory-proposal-created-7c1a4770",
+  "created_at": "2026-08-18T04:35:20+00:00",
+  "event_type": "MEMORY_PROPOSAL_CREATED",
+  "actor": "user",
+  "source_type": "",
+  "source_id": "",
+  "target_type": "memory_proposal",
+  "target_id": "proposal-20260818-043520-readme-md-8a7372e6",
+  "message": "README.md를 체크리스트 섹션별 폴더로 분리 및 이미지 경로 갱신",
+  "data": {
+    "suggested_type": "task"
+  }
+}

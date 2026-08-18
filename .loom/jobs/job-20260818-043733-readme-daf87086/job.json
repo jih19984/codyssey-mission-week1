@@ -1,0 +1,14 @@
+{
+  "id": "job-20260818-043733-readme-daf87086",
+  "title": "README 문서 구조 개편",
+  "goal": "체크리스트 기반의 단일 README.md를 섹션별 독립 폴더 구조로 재구성하여 각 섹션의 설명과 스크린샷을 함께 관리하고, 문서 탐색성과 유지보수성을 높인다.",
+  "status": "PENDING",
+  "created_at": "2026-08-18T04:37:33+00:00",
+  "updated_at": "2026-08-18T04:37:33+00:00",
+  "context_refs": [],
+  "task_ids": [
+    "task-20260818-043733-readme-md-6-f379814e"
+  ],
+  "branch_name": "develop",
+  "checkpoint_ids": []
+}

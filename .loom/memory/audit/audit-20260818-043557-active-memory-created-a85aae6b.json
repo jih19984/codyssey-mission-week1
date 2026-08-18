@@ -1,0 +1,15 @@
+{
+  "id": "audit-20260818-043557-active-memory-created-a85aae6b",
+  "created_at": "2026-08-18T04:35:57+00:00",
+  "event_type": "ACTIVE_MEMORY_CREATED",
+  "actor": "user",
+  "source_type": "memory_proposal",
+  "source_id": "proposal-20260818-043520-proposal-46eb1e40",
+  "target_type": "active_memory",
+  "target_id": "memory-20260818-043557-memory-cf81b837",
+  "message": "미션 문서는 체크리스트 항목 단위 폴더 구조로 구성",
+  "data": {
+    "memory_type": "principles",
+    "category_key": "principle"
+  }
+}

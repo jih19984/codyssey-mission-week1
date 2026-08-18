@@ -1,0 +1,96 @@
+{
+  "id": "advisor-9eb35c80c6e8",
+  "created_at": "2026-08-18T04:32:19+00:00",
+  "updated_at": "2026-08-18T04:34:40+00:00",
+  "messages": [
+    {
+      "role": "user",
+      "content": "현재 프로젝트의 폴더 구조를 정의해주세요."
+    },
+    {
+      "role": "assistant",
+      "content": "사용자는 현재 코드요세이 미션 1주차 저장소(터미널/Docker/Git 실습 정리 레포)의 폴더 구조를 정의해달라고 요청했습니다. 제공된 컨텍스트에는 README.md(전체 실습 로그, images/*.png 참조), AGENTS.md(Loom 통제 규칙), .loom/project.md(Loom 메모리 루트)만 확인되며, 실제 디렉터리 트리(ls -R 결과)는 제공되지 않았습니다. 따라서 \"현재 구조를 있는 그대로 보고\"가 아니라 \"어떤 구조로 정리할지\"에 대한 설계 결정으로 해석했습니다.\n[추천] 미션 체크리스트 기준 주제별 폴더 분리: README.md의 6개 체크리스트 섹션(터미널/권한, Docker 기본 운영, Dockerfile·네트워크, 데이터 영속성, Git·GitHub, 문제해결)에 맞춰 01-terminal-permissions/, 02-docker-basics/, 03-dockerfile-network/, 04-data-persistence/, 05-git-github/, 06-troubleshooting/ 폴더를 만들고, 각 폴더에 해당 섹션의 설명과 관련 스크린샷(images/ 하위)을 함께 배치합니다. 루트 README.md는 개요와 각 폴더로의 링크만 남깁니다.\n[대안] 최소 변경: docs/ · images/ 분리만 적용: 루트 README.md는 그대로 유지하되, 현재 암묵적으로 존재하는 스크린샷들을 images/(또는 assets/images/) 폴더로 명시적으로 묶고, 실습 중 만든 Dockerfile·스크립트 등 실행 산출물은 mission/(가칭) 또는 docker/ 폴더 하나에 모읍니다. README 섹션 구조는 손대지 않습니다.\n[대안] 루트 설정 파일 위치 고정 + 산출물만 하위 디렉터리로: README.md, AGENTS.md, CLAUDE.md, .loom/은 저장소 루트에 그대로 두고, 미션 실습 결과물 전체를 week1/ 같은 단일 하위 디렉터리로 모아 이후 2주차 이상 미션이 추가될 때 week2/, week3/로 확장 가능한 구조를 만듭니다."
+    }
+  ],
+  "response": {
+    "interpretation": "사용자는 현재 코드요세이 미션 1주차 저장소(터미널/Docker/Git 실습 정리 레포)의 폴더 구조를 정의해달라고 요청했습니다. 제공된 컨텍스트에는 README.md(전체 실습 로그, images/*.png 참조), AGENTS.md(Loom 통제 규칙), .loom/project.md(Loom 메모리 루트)만 확인되며, 실제 디렉터리 트리(ls -R 결과)는 제공되지 않았습니다. 따라서 \"현재 구조를 있는 그대로 보고\"가 아니라 \"어떤 구조로 정리할지\"에 대한 설계 결정으로 해석했습니다.",
+    "options": [
+      {
+        "id": "topic-mapped",
+        "title": "미션 체크리스트 기준 주제별 폴더 분리",
+        "recommendation": "README.md의 6개 체크리스트 섹션(터미널/권한, Docker 기본 운영, Dockerfile·네트워크, 데이터 영속성, Git·GitHub, 문제해결)에 맞춰 01-terminal-permissions/, 02-docker-basics/, 03-dockerfile-network/, 04-data-persistence/, 05-git-github/, 06-troubleshooting/ 폴더를 만들고, 각 폴더에 해당 섹션의 설명과 관련 스크린샷(images/ 하위)을 함께 배치합니다. 루트 README.md는 개요와 각 폴더로의 링크만 남깁니다.",
+        "rationale": "현재 README.md가 모든 섹션을 하나의 긴 문서로 담고 있어 특정 항목(예: chmod 실습, 볼륨 영속성 검증)을 찾기 어렵습니다. 체크리스트와 1:1로 매핑되는 폴더는 채점자나 협업자가 항목별 증거를 빠르게 확인할 수 있게 하고, 이후 주차 미션이 추가될 때도 동일한 패턴을 반복 적용할 수 있습니다.",
+        "tradeoffs": [
+          "기존 README.md 본문을 여러 파일로 쪼개는 리라이팅 작업이 필요합니다.",
+          "이미지 경로(images/mkdir_prc.png 등)가 섹션별 폴더로 이동하면서 참조 경로를 모두 갱신해야 합니다.",
+          "폴더 개수가 늘어나 단일 파일만 필요했던 협업자에게는 오히려 탐색 비용이 증가할 수 있습니다."
+        ],
+        "evidence": [
+          {
+            "path": "README.md",
+            "summary": "1~6번 체크리스트 섹션과 각 섹션에 대응하는 상세 검증 로그·images/*.png 참조가 순차적으로 나열되어 있음"
+          }
+        ],
+        "workflow_impact": "Loom Job/Task나 Memory에는 영향 없음. 순수 문서/자산 재배치이며, .loom/과 AGENTS.md는 건드리지 않으므로 Loom 통제 계약(workflow-advisor, workflow-memory) 범위 밖의 로컬 파일 변경입니다.",
+        "recommended": true
+      },
+      {
+        "id": "minimal-docs-assets",
+        "title": "최소 변경: docs/ · images/ 분리만 적용",
+        "recommendation": "루트 README.md는 그대로 유지하되, 현재 암묵적으로 존재하는 스크린샷들을 images/(또는 assets/images/) 폴더로 명시적으로 묶고, 실습 중 만든 Dockerfile·스크립트 등 실행 산출물은 mission/(가칭) 또는 docker/ 폴더 하나에 모읍니다. README 섹션 구조는 손대지 않습니다.",
+        "rationale": "이미 README.md가 images/mkdir_prc.png 형태로 이미지 경로를 참조하고 있어, 이 옵션은 기존 문서를 재작성하지 않고 산출물 위치만 표준화하는 가장 낮은 리스크의 접근입니다. 문서 재구성 없이도 docs vs 실행 파일 구분이 생겨 저장소 탐색이 쉬워집니다.",
+        "tradeoffs": [
+          "체크리스트 항목별 탐색성은 topic-mapped 옵션만큼 개선되지 않습니다.",
+          "Dockerfile·스크립트 등 실제 코드 산출물이 컨텍스트에 명시적으로 보이지 않아, 폴더명(mission/ 등)이 실제 파일 종류와 맞는지 재확인이 필요합니다."
+        ],
+        "evidence": [
+          {
+            "path": "README.md",
+            "summary": "images/*.png 상대 경로 참조가 이미 존재해 images 폴더가 관례적으로 쓰이고 있음을 시사"
+          }
+        ],
+        "workflow_impact": "Job/Task/Memory 흐름과 무관한 로컬 파일 이동입니다. AGENTS.md의 Loom 통제 규칙은 .loom/ 메타데이터 직접 수정을 금지할 뿐 이번 변경 범위(README 자산 폴더)와는 무관합니다.",
+        "recommended": false
+      },
+      {
+        "id": "root-config-untouched",
+        "title": "루트 설정 파일 위치 고정 + 산출물만 하위 디렉터리로",
+        "recommendation": "README.md, AGENTS.md, CLAUDE.md, .loom/은 저장소 루트에 그대로 두고, 미션 실습 결과물 전체를 week1/ 같은 단일 하위 디렉터리로 모아 이후 2주차 이상 미션이 추가될 때 week2/, week3/로 확장 가능한 구조를 만듭니다.",
+        "rationale": "AGENTS.md는 .loom/ 메타데이터를 직접 수정하지 말라고 명시하며, 많은 에이전트/CLI 도구가 AGENTS.md·CLAUDE.md·README.md를 루트에서 찾는 관례가 있습니다. 이 옵션은 그 관례를 지키면서 미션 단위로 확장 가능한 구조를 미리 마련합니다.",
+        "tradeoffs": [
+          "현재는 1주차 미션만 존재해 week1/ 분리의 이점이 즉시 드러나지 않고, 다음 주차가 실제로 시작되기 전까지는 과도한 설계로 보일 수 있습니다.",
+          "기존 images/ 등 상대 경로 참조를 week1/ 하위로 옮기면서 전부 갱신해야 합니다."
+        ],
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "summary": ".loom/ metadata를 직접 수정하지 않습니다 라고 명시해 루트의 통제 파일 위치를 고정해야 함을 시사"
+          },
+          {
+            "path": ".loom/project.md",
+            "summary": "Loom 프로젝트 메모리 루트로 저장소 루트에 위치, loom init/analyze-repo로 생성·보강됨"
+          }
+        ],
+        "workflow_impact": ".loom/ 위치를 그대로 유지하므로 workflow-memory 계약(Proposal Inbox/Active Memory/Archive) 동작에는 영향 없음. Job/Task 흐름과도 무관한 순수 디렉터리 재배치입니다.",
+        "recommended": false
+      }
+    ],
+    "open_questions": [
+      "현재 저장소의 실제 최상위 디렉터리/파일 목록(ls -R)이 컨텍스트에 없어, README가 참조하는 images/ 폴더나 Dockerfile 등 실행 산출물이 이미 어디에 존재하는지 확인이 필요합니다.",
+      "이 폴더 구조 정의가 문서(README 등) 재구성 목적인지, 아니면 Dockerfile·스크립트 등 실제 코드 산출물의 배치까지 포함하는지 범위를 명확히 해주세요.",
+      "2주차 이후 미션이 동일 저장소에 이어서 쌓일 예정인지, 아니면 1주차로 종료되는 저장소인지에 따라 확장성 고려 여부가 달라집니다."
+    ],
+    "selection_mode": "single"
+  },
+  "context_paths": [
+    "README.md",
+    ".loom/project.md",
+    "AGENTS.md"
+  ],
+  "selected_option_id": "topic-mapped",
+  "selected_option_ids": [
+    "topic-mapped"
+  ],
+  "status": "COMPLETED",
+  "error": ""
+}
