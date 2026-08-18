@@ -1,0 +1,2 @@
+{"id": "event-a3d3f15b2b1e", "type": "foreground_session_started", "message": "Foreground task session started.", "created_at": "2026-08-18T04:39:47+00:00", "agent": "foreground", "task_id": "task-20260818-043733-readme-md-6-f379814e"}
+{"id": "event-0850fdde3ba2", "type": "foreground_session_done", "message": "docs: README를 6개 체크리스트 섹션별 폴더로 분리하고 이미지 경로 정리", "created_at": "2026-08-18T04:43:48+00:00", "agent": "foreground", "task_id": "task-20260818-043733-readme-md-6-f379814e"}

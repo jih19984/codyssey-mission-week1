@@ -1,0 +1,40 @@
+{
+  "id": "task-run-20260818-043947-task-def-20260818-043733-readme-md-6-3c0b9e0f-32905d6f",
+  "job_run_id": "job-run-20260818-043947-job-20260818-043733-readme-daf87086-7df75f10",
+  "task_definition_id": "task-def-20260818-043733-readme-md-6-3c0b9e0f",
+  "status": "DONE",
+  "created_at": "2026-08-18T04:39:47+00:00",
+  "updated_at": "2026-08-18T04:43:48+00:00",
+  "legacy_task_id": "task-20260818-043733-readme-md-6-f379814e",
+  "attempt": 1,
+  "assigned_agent": "foreground",
+  "worker_id": "",
+  "heartbeat_at": "",
+  "lease_expires_at": "",
+  "queued_at": "",
+  "started_at": "2026-08-18T04:39:47+00:00",
+  "completed_at": "2026-08-18T04:43:48+00:00",
+  "last_error": "",
+  "commit_refs": [
+    "b04619cc86863d370f7eca3793526b32f24c6815"
+  ],
+  "branch_name": "develop",
+  "git_dirty": true,
+  "git_snapshot_captured_at": "2026-08-18T04:43:48+00:00",
+  "artifacts": [
+    ".loom/tasks/task-20260818-043733-readme-md-6-f379814e/agent-events.jsonl",
+    ".loom/tasks/task-20260818-043733-readme-md-6-f379814e/artifacts.json",
+    ".loom/tasks/task-20260818-043733-readme-md-6-f379814e/context.md",
+    ".loom/tasks/task-20260818-043733-readme-md-6-f379814e/decision.md",
+    ".loom/tasks/task-20260818-043733-readme-md-6-f379814e/git-snapshot.json",
+    ".loom/tasks/task-20260818-043733-readme-md-6-f379814e/logs.txt",
+    ".loom/tasks/task-20260818-043733-readme-md-6-f379814e/previous-results.md",
+    ".loom/tasks/task-20260818-043733-readme-md-6-f379814e/prompt.md",
+    ".loom/tasks/task-20260818-043733-readme-md-6-f379814e/result.md",
+    ".loom/tasks/task-20260818-043733-readme-md-6-f379814e/troubleshooting.md"
+  ],
+  "checkpoint_ids": [
+    "checkpoint-20260818-044348-task-completed-readme-md-6-85ab5bac"
+  ],
+  "review_required_reason": ""
+}

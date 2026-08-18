@@ -1,0 +1,8 @@
+[2026-08-18T04:39:47+00:00] agent=foreground task=task-20260818-043733-readme-md-6-f379814e Foreground task session started.
+[2026-08-18T04:40:00+00:00] agent=foreground task=task-20260818-043733-readme-md-6-f379814e Created 6 section folders: 01-terminal-permissions, 02-docker-basics, 03-dockerfile-network, 04-data-persistence, 05-git-github, 06-troubleshooting.
+[2026-08-18T04:40:10+00:00] agent=foreground task=task-20260818-043733-readme-md-6-f379814e Moved 8 screenshots via git mv into 01-terminal-permissions/images/ (6 files) and 03-dockerfile-network/images/ (2 files).
+[2026-08-18T04:40:20+00:00] agent=foreground task=task-20260818-043733-readme-md-6-f379814e Extracted README.md sections (original lines 79-728) into per-folder README.md files, promoted top heading from H3 to H1.
+[2026-08-18T04:40:30+00:00] agent=foreground task=task-20260818-043733-readme-md-6-f379814e Rewrote root README.md: kept overview/environment/checklist, converted checklist section headers into links to each folder README, removed relocated detailed content.
+[2026-08-18T04:40:40+00:00] agent=foreground task=task-20260818-043733-readme-md-6-f379814e Validated: all 6 root links resolve to existing files; all 8 image references in folder READMEs resolve to existing files; checkmark (✅) count matches original (63=63).
+[2026-08-18T04:40:50+00:00] agent=foreground task=task-20260818-043733-readme-md-6-f379814e Staged changes with git add (README.md + 6 section folders).
+[2026-08-18T04:43:48+00:00] agent=foreground task=task-20260818-043733-readme-md-6-f379814e docs: README를 6개 체크리스트 섹션별 폴더로 분리하고 이미지 경로 정리
